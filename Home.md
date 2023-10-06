@@ -11,28 +11,7 @@ LinkCollect is a web application that allows users to create and share collectio
 - Share collections with others via unique URLs
 - Explore and discover public collections from other users
 - Responsive design for seamless browsing on different devices
-
-## Getting Started
-
-### Installation
-
-To run LinkCollect locally or deploy it to your own server, follow these steps:
-
-1. Clone the repository from GitHub:
-
-`git clone https://github.com/linkcollect/Main-Website-Linkcollect.git`
-
-
-2. Install the necessary dependencies:
-
-`cd Main-Website-Linkcollect`
-
-`npm install`
-
-`npm start`
-
-7. Open your web browser and visit `http://localhost:3000` to access LinkCollect.
-
+  
 ### Usage
 
 #### Creating Collections
