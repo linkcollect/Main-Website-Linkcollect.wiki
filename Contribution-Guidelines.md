@@ -10,21 +10,30 @@ We welcome contributions from the community to enhance LinkCollect. If you'd lik
 
 ## Getting Started
 
+### Prerequisites
+
+- Have the *LTS* version of *NodeJS* installed on your computer to work on this project.
+- Create an account on [Linkcollect](https://linkcollect.io/login)
+
 ### Installation
 
 To run LinkCollect locally or deploy it to your own server, follow these steps:
 
 1. Clone the repository from GitHub:
 
-`git clone https://github.com/linkcollect/Main-Website-Linkcollect.git`
-
+```bash
+git clone https://github.com/linkcollect/Main-Website-Linkcollect.git
+```
 
 2. Install the necessary dependencies:
 
-`cd Main-Website-Linkcollect`
+```bash
+npm install
+```
 
-`npm install`
+3. Run the development environment:
+```bash
+npm start
+```
 
-`npm start`
-
-7. Open your web browser and visit `http://localhost:3000` to access LinkCollect.
+4. Open your web browser and visit `http://localhost:3000` to access LinkCollect Development site.
