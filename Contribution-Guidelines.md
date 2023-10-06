@@ -37,3 +37,11 @@ npm start
 ```
 
 4. Open your web browser and visit `http://localhost:3000` to access LinkCollect Development site.
+
+## Git Rules
+
+1. Any new features, should be worked on a **new** `feature` branch. (Use the naming convention)
+
+2. Merge **ONLY** into the `develop` branch in `local` repository, before creating a Pull Request.
+
+3. Create pull request to the `develop` branch in [linkcollect/Main-Website-Linkcollect](https://github.com/linkcollect/Main-Website-Linkcollect)
